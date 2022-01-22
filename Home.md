@@ -17,7 +17,7 @@ Feel free to visit any page to get information about how it works and the permis
 * [MySQL](https://github.com/DiamondDagger590/CakeTwitch/wiki/MySQL-Configuration)
 
 ## Setup your plugin
-* Configurations
+* [Configurations](https://github.com/DiamondDagger590/CakeTwitch/wiki/Configurations)
 * Updater
 * Users and Streamers
 * EventSub
