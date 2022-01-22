@@ -4,4 +4,5 @@ You must follow this steps in order to get the credentials:
 
 1. Get into the [dev portal](https://dev.twitch.tv/) on twitch and log in with your twitch account.
 2. Go and click **Console** on the top right corner.
-![](https://imgur.com/a/1V9UftG)
+
+![Imgur Image](https://imgur.com/a/1V9UftG.png)
