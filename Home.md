@@ -23,7 +23,7 @@ Feel free to visit any page to get information about how it works and the permis
 * [EventSub](https://github.com/DiamondDagger590/CakeTwitch/wiki/EventSub)
 
 ## Others
-* Permissions
+* [Permissions](https://github.com/DiamondDagger590/CakeTwitch/wiki/Permissions)
 
 ## For Users
 ### Twitch
