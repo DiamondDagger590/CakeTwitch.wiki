@@ -30,4 +30,4 @@ Feel free to visit any page to get information about how it works and the permis
 * [Registration](https://github.com/DiamondDagger590/CakeTwitch/wiki/Registration)
 * [Settings](https://github.com/DiamondDagger590/CakeTwitch/wiki/Settings)
 
-## Gallery
+## [Gallery](https://github.com/DiamondDagger590/CakeTwitch/wiki/Gallery)
