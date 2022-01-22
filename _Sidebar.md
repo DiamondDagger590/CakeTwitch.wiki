@@ -7,3 +7,4 @@
 * [Users](https://github.com/DiamondDagger590/CakeTwitch/wiki/Users-and-Streamers)
 * [EventSub](https://github.com/DiamondDagger590/CakeTwitch/wiki/EventSub)
 * [Permissions](https://github.com/DiamondDagger590/CakeTwitch/wiki/Permissions)
+* [Registration](https://github.com/DiamondDagger590/CakeTwitch/wiki/Registration)
