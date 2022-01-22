@@ -9,3 +9,4 @@
 * [Permissions](https://github.com/DiamondDagger590/CakeTwitch/wiki/Permissions)
 * [Registration](https://github.com/DiamondDagger590/CakeTwitch/wiki/Registration)
 * [Settings](https://github.com/DiamondDagger590/CakeTwitch/wiki/Settings)
+* [Gallery](https://github.com/DiamondDagger590/CakeTwitch/wiki/Gallery)
