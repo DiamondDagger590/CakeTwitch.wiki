@@ -5,7 +5,7 @@ Feel free to visit any page to get information about how it works and the permis
 # Sections
 ## For Administrators
 ### Commands
-[/CakeTwitch](https://github.com/DiamondDagger590/CakeTwitch/wiki/Commands)
+* [/CakeTwitch](https://github.com/DiamondDagger590/CakeTwitch/wiki/Commands)
 
 ## Files
 * [Settings.yml](https://github.com/DiamondDagger590/CakeTwitch/blob/master/src/main/resources/Settings.yml)
@@ -14,7 +14,7 @@ Feel free to visit any page to get information about how it works and the permis
 * [Default.yml](https://github.com/DiamondDagger590/CakeTwitch/blob/master/src/main/resources/Configs/Default.yml)
 
 ## Config
-MySQL
+* [MySQL](https://github.com/DiamondDagger590/CakeTwitch/wiki/MySQL-Configuration)
 
 ## Setup your plugin
 * Configurations
@@ -23,7 +23,7 @@ MySQL
 * EventSub
 
 ## Others
-Permissions
+* Permissions
 
 ## For Users
 ### Twitch
