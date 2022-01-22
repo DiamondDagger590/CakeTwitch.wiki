@@ -1,6 +1,6 @@
 Welcome to the CakeTwitch WikiPedia!
 
-Just feel free to visit any page to get information about how it works and the permissions required for your users as example.
+Feel free to visit any page to get information about how it works and the permissions required for your users as example.
 
 # Sections
 ## For Administrators
@@ -8,16 +8,16 @@ Just feel free to visit any page to get information about how it works and the p
 [/CakeTwitch](https://github.com/DiamondDagger590/CakeTwitch/wiki/Commands)
 
 ## Files
-* Settings.yml File
-* Lang.yml File
-* Emojis.yml File
-* Default.yml File
-* Config
+* [Settings.yml](https://github.com/DiamondDagger590/CakeTwitch/blob/master/src/main/resources/Settings.yml)
+* [Lang.yml](https://github.com/DiamondDagger590/CakeTwitch/blob/master/src/main/resources/Lang.yml)
+* [Emojis.yml](https://github.com/DiamondDagger590/CakeTwitch/blob/master/src/main/resources/Emojis.yml)
+* [Default.yml](https://github.com/DiamondDagger590/CakeTwitch/blob/master/src/main/resources/Configs/Default.yml)
 
-## MySQL
-Setup your plugin
+## Config
+MySQL
 
-## Configurations
+## Setup your plugin
+* Configurations
 * Updater
 * Users and Streamers
 * EventSub
