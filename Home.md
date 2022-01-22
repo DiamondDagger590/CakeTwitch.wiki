@@ -20,7 +20,7 @@ Feel free to visit any page to get information about how it works and the permis
 * [Configurations](https://github.com/DiamondDagger590/CakeTwitch/wiki/Configurations)
 * [Updater](https://github.com/DiamondDagger590/CakeTwitch/wiki/Updater)
 * [Users and Streamers](https://github.com/DiamondDagger590/CakeTwitch/wiki/Users-and-Streamers)
-* EventSub
+* [EventSub](https://github.com/DiamondDagger590/CakeTwitch/wiki/EventSub)
 
 ## Others
 * Permissions
