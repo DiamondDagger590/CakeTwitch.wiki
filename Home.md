@@ -27,7 +27,7 @@ Feel free to visit any page to get information about how it works and the permis
 
 ## For Users
 ### Twitch
-* Registration
+* [Registration](https://github.com/DiamondDagger590/CakeTwitch/wiki/Registration)
 * Settings
 
 ## Gallery
