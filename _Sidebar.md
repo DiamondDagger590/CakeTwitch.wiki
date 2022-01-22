@@ -8,3 +8,4 @@
 * [EventSub](https://github.com/DiamondDagger590/CakeTwitch/wiki/EventSub)
 * [Permissions](https://github.com/DiamondDagger590/CakeTwitch/wiki/Permissions)
 * [Registration](https://github.com/DiamondDagger590/CakeTwitch/wiki/Registration)
+* [Settings](https://github.com/DiamondDagger590/CakeTwitch/wiki/Settings)
