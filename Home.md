@@ -5,7 +5,7 @@ Just feel free to visit any page to get information about how it works and the p
 # Sections
 ## For Administrators
 ### Commands
-/CakeTwitch
+[/CakeTwitch](https://github.com/DiamondDagger590/CakeTwitch/wiki/Commands)
 
 ## Files
 Settings.yml File
