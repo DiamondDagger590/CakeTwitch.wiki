@@ -5,3 +5,4 @@
 * [Configurations](https://github.com/DiamondDagger590/CakeTwitch/wiki/Configurations)
 * [Updater](https://github.com/DiamondDagger590/CakeTwitch/wiki/Updater)
 * [Users](https://github.com/DiamondDagger590/CakeTwitch/wiki/Users-and-Streamers)
+* [EventSub](https://github.com/DiamondDagger590/CakeTwitch/wiki/EventSub)
